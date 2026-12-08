@@ -1,0 +1,6 @@
+{
+  "name": "Call-Viper",
+  "description": "End-to-end encrypted messaging, audio and video calls, message deletion, and 24-hour status updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
